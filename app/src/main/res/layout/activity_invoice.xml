@@ -1,0 +1,322 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AbsoluteLayout xmlns:android="http://schemas.android.com/apk/res/android"
+
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".InvoiceActivity"
+    tools:ignore="Deprecated"
+    android:layout_margin="10dp"
+    android:id="@+id/invoicelayout"
+    android:background="@drawable/img"
+
+    >
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/contact_no_n_8788889269_n_7768056754"
+        android:layout_x="60dp"
+        android:layout_y="100dp"
+        android:textStyle="bold"
+        android:textSize="12sp"
+        android:autoLink="phone"
+
+
+        />
+<ImageView
+    android:layout_width="20dp"
+    android:layout_height="30dp"
+    android:src="@drawable/instalogo"
+    android:layout_x="217dp"
+    android:layout_y="95dp"
+    />
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/collegemateofficial_gmail_com"
+        android:layout_x="240dp"
+        android:layout_y="100dp"
+        android:textStyle="bold"
+        android:textSize="14sp"
+        android:gravity="center"
+        />
+
+    <ImageView
+        android:layout_width="20dp"
+        android:layout_height="90dp"
+        android:src="@drawable/whatsapplogo"
+        android:layout_x="217dp"
+        android:layout_y="95dp"
+        />
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="CollegeMate"
+        android:layout_x="240dp"
+        android:layout_y="130dp"
+        android:textStyle="bold"
+        android:textSize="14sp"
+        android:gravity="center"
+        />
+
+<ImageView
+    android:id="@+id/details"
+    android:layout_width="50dp"
+    android:layout_height="50dp"
+    android:layout_x="30dp"
+    android:layout_y="35dp"
+    android:src="@drawable/logo"
+    android:contentDescription="@string/todo" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/collegemate"
+        android:layout_x="80dp"
+        android:layout_y="43dp"
+        android:textStyle="bold"
+        android:textSize="26sp"
+        android:textColor="@color/red2"
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/bill_to"
+        android:layout_x="30dp"
+        android:layout_y="170dp"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        android:textColor="@color/red"
+        />
+    <TextView
+        android:id="@+id/customername2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:layout_x="50dp"
+        android:layout_y="190dp"
+        android:textStyle="bold"
+        android:textSize="14sp"
+        android:textAlignment="center"
+
+        />
+    <TextView
+        android:id="@+id/contact2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:layout_x="50dp"
+        android:layout_y="210dp"
+        android:textStyle="bold"
+        android:textSize="14sp"
+
+        />
+    <TextView
+        android:id="@+id/college2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:layout_x="50dp"
+        android:layout_y="230dp"
+        android:textStyle="bold"
+        android:textSize="14sp"
+
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/project_topic"
+        android:layout_x="30dp"
+        android:layout_y="290dp"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        android:textColor="@color/red"
+        />
+
+    <TextView
+        android:id="@+id/topic2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_x="50dp"
+        android:layout_y="320dp"
+        android:text=""
+        android:textSize="14sp"
+        android:textStyle="bold"
+
+        />
+
+    <TableLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_x="220dp"
+        android:layout_y="220dp">
+
+        <TableRow
+            android:gravity="center">
+            <TextView
+                android:text="@string/tax_invoice"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:textColor="@color/red"
+                />
+
+        </TableRow>
+
+        <TableRow
+            android:gravity="center">
+            <TextView
+                android:text="@string/nplace_of_supply"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:gravity="center"
+                />
+            <TextView
+                android:text="@string/nmaharashtra"
+                android:textSize="11sp"
+                android:textStyle="normal"
+                android:gravity="center"
+                />
+
+        </TableRow>
+
+        <TableRow
+            android:gravity="center">
+            <TextView
+                android:text="@string/ndate"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:gravity="center"
+                />
+            <TextView
+                android:id="@+id/date2"
+                android:text=""
+                android:textSize="11sp"
+                android:textStyle="normal"
+                android:gravity="center"
+                />
+
+        </TableRow>
+
+    </TableLayout>
+
+    <TableLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_x="250dp"
+        android:layout_y="320dp">
+
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/red3"
+            android:gravity="center">
+
+            <TextView
+                android:layout_marginRight="12dp"
+                android:gravity="center"
+                android:text="@string/total"
+                android:textSize="14sp"
+                android:textStyle="bold"
+
+                />
+
+            <TextView
+                android:id="@+id/total2"
+                android:gravity="center"
+                android:text=""
+                android:textSize="14sp"
+                android:textStyle="normal"
+                android:minWidth="40dp"
+
+                />
+
+        </TableRow>
+
+        <TableRow
+            android:gravity="center">
+            <TextView
+                android:text="@string/received2"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:layout_marginRight="12dp"
+                />
+            <TextView
+                android:id="@+id/received2"
+                android:text=""
+                android:textSize="14sp"
+                android:textStyle="normal"
+                android:gravity="center"
+                android:minWidth="40dp"
+                />
+
+        </TableRow>
+        <TableRow
+            android:gravity="center">
+            <TextView
+                android:text="@string/nbalance"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:layout_marginRight="12dp"
+                />
+            <TextView
+                android:id="@+id/balance2"
+                android:text=""
+                android:textSize="14sp"
+                android:textStyle="normal"
+                android:gravity="center"
+                android:minWidth="40dp"
+                />
+
+        </TableRow>
+
+    </TableLayout>
+
+<TextView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="@string/nneha_chandele"
+    android:layout_x="50dp"
+    android:layout_y="450dp"
+    android:textStyle="italic|bold"
+    android:fontFamily="sans-serif-condensed-light"
+    />
+    <ImageView
+        android:layout_width="80dp"
+        android:layout_height="70dp"
+        android:layout_x="50dp"
+        android:layout_y="460dp"
+        android:src="@drawable/nehasign"
+        android:contentDescription="@string/todo" />
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/nroshan_patil"
+        android:layout_x="250dp"
+        android:layout_y="450dp"
+        android:textStyle="italic|bold"
+        android:fontFamily="sans-serif-condensed-light"
+        />
+    <ImageView
+        android:layout_width="90dp"
+        android:layout_height="70dp"
+        android:layout_x="250dp"
+        android:layout_y="460dp"
+        android:src="@drawable/roshansign"
+        android:contentDescription="@string/todo" />
+<Button
+    android:id="@+id/printButton"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_x="160dp"
+    android:layout_y="590dp"
+    android:text="@string/print"
+    />
+</AbsoluteLayout>
+

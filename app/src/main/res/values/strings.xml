@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">Invoice Maker</string>
+    <string name="invoice_details">Customer Details</string>
+    <string name="customer_name">Customer Name:</string>
+    <string name="contact_no">Contact No:</string>
+    <string name="project_name">Project Name:</string>
+    <string name="college_name">College Name:</string>
+    <string name="total_amount">Total Amount:</string>
+    <string name="received">Received:</string>
+    <string name="balance">Balance:</string>
+    <string name="date">Date:</string>
+    <string name="generate">Generate</string>
+    <string name="_27_01_2024">27/01/2024</string>
+    <string name="_500">500</string>
+    <string name="_1000">1000</string>
+    <string name="clg">clg</string>
+    <string name="project">Project</string>
+    <string name="_878883393">878883393</string>
+    <string name="abc">abc</string>
+    <string name="collegemate">CollegeMate</string>
+    <string name="nroshan_patil">Roshan Patil</string>
+    <string name="nneha_chandele">Neha Chandele</string>
+    <string name="nbalance">Balance:</string>
+    <string name="contact_no_n_8788889269_n_7768056754">Contact No:\n 📞 8788889269 \n 📞 7768056754</string>
+    <string name="collegemateofficial_gmail_com">collegemate_official</string>
+    <string name="bill_to">Bill To:</string>
+    <string name="project_topic">Project Topic:</string>
+    <string name="tax_invoice">Tax Invoice</string>
+    <string name="nplace_of_supply">\nPlace of Supply:</string>
+    <string name="nmaharashtra">\nMaharashtra</string>
+    <string name="ndate">\nDate:</string>
+    <string name="total">Total:</string>
+    <string name="received2">Received:</string>
+    <string name="todo">TODO</string>
+    <string name="print">Print</string>
+</resources>
